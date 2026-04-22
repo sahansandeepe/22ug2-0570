@@ -1,4 +1,4 @@
-# CCS3308 – 22UG2_0570 -Assignment 1
+# flask-redis-docker-app
 
 ## Deployment Requirements
 - I run Docker Container from Docker Desktop (Windows11)
